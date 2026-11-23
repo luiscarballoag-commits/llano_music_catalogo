@@ -1902,6 +1902,14 @@
       "duracion": null
     },
     {
+      "id": "omar_garcia_monumento_de_mujer",
+      "titulo": "Monumento De Mujer",
+      "artista": "Omar García",
+      "imagen": "https://drive.google.com/uc?export=download&id=1YsUICJ1x63xEZJ6tr3BRRRuDf_cC6qJF",
+      "url": "https://drive.google.com/uc?export=download&id=1g0Fi-klYotdWJ8yEzzjc1WOEtFP4zaS1",
+      "audio": "https://drive.google.com/uc?export=download&id=1g0Fi-klYotdWJ8yEzzjc1WOEtFP4zaS1"
+    },
+    {
       "id": "omar_garcia_llano_bonito",
       "titulo": "Llano Bonito",
       "artista": "Omar García",

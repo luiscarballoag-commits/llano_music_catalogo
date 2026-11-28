@@ -4733,6 +4733,38 @@
       "imagen": "assets/images/artistas/Rafael_Perez.png",
       "url": "https://drive.google.com/uc?export=download&id=1InHtpi76EqY9bfBrYa0c7Z2uTRRdJ8ry",
       "audio": "https://drive.google.com/uc?export=download&id=1InHtpi76EqY9bfBrYa0c7Z2uTRRdJ8ry"
+    },
+    {
+      "id": "omar_valera_catira_de_mis_ensuenos",
+      "titulo": "Catira De Mis Ensueños",
+      "artista": "Omar Valera",
+      "imagen": "https://drive.google.com/uc?export=download&id=1F9qjQvSzAF9kiJ24WN_zPIb25my5SN2o",
+      "url": "https://drive.google.com/uc?export=download&id=1RhanTmViVRFlGK3kvMjfn1OvMSD_uUCW",
+      "audio": "https://drive.google.com/uc?export=download&id=1RhanTmViVRFlGK3kvMjfn1OvMSD_uUCW"
+    },
+    {
+      "id": "omar_valera_amor_romance_y_coleo",
+      "titulo": "Amor, Romance Y Coleo",
+      "artista": "Omar Valera",
+      "imagen": "https://drive.google.com/uc?export=download&id=1F9qjQvSzAF9kiJ24WN_zPIb25my5SN2o",
+      "url": "https://drive.google.com/uc?export=download&id=1cuiaH2Ozl8vHESM3Y7FPkfk45calBZxa",
+      "audio": "https://drive.google.com/uc?export=download&id=1cuiaH2Ozl8vHESM3Y7FPkfk45calBZxa"
+    },
+    {
+      "id": "omar_valera_de_regreso_a_mi_llanura",
+      "titulo": "De Regreso A Mi Llanura",
+      "artista": "Omar Valera",
+      "imagen": "https://drive.google.com/uc?export=download&id=1F9qjQvSzAF9kiJ24WN_zPIb25my5SN2o",
+      "url": "https://drive.google.com/uc?export=download&id=1rLGPEN_McLqvfsyeXE5YDJXKM5GXUqYd",
+      "audio": "https://drive.google.com/uc?export=download&id=1rLGPEN_McLqvfsyeXE5YDJXKM5GXUqYd"
+    },
+    {
+      "id": "omar_valera_a_peticion_de_la_brisa",
+      "titulo": "A Petición De La Brisa",
+      "artista": "Omar Valera",
+      "imagen": "https://drive.google.com/uc?export=download&id=1F9qjQvSzAF9kiJ24WN_zPIb25my5SN2o",
+      "url": "https://drive.google.com/uc?export=download&id=1mH0-zxwnKkesntrQ77UjKczKjmoCBDIn",
+      "audio": "https://drive.google.com/uc?export=download&id=1mH0-zxwnKkesntrQ77UjKczKjmoCBDIn"
     }
   ]
 }

@@ -2999,6 +2999,15 @@
       "duracion": null
     },
     {
+      "id": "santiago_rojas_triste_navidad",
+      "titulo": "Triste Navidad",
+      "artista": "Santiago Rojas",
+      "imagen": "assets/images/clasicos/Santiago_Rojas.png",
+      "url": "https://drive.google.com/uc?export=download&id=1gBqmX5wyoBbn54HGNUBwYXxpXJdW_qF-",
+      "audio": "https://drive.google.com/uc?export=download&id=1gBqmX5wyoBbn54HGNUBwYXxpXJdW_qF-",
+      "duracion": null
+    },
+    {
       "id": "santiago_rojas_1_o40YEOVVJEBnhgwiY4a0PLikjSeT4v7",
       "titulo": "El Cristofue",
       "artista": "Santiago Rojas",

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-11",
+  "publicidades": [
+    {
+      "id": "producciones-lcarballog-001",
+      "empresa": "Producciones Lcarballog",
+      "logo": "",
+      "mensaje": "Producciones Lcarballog: publicidad, producción audiovisual y servicios digitales.",
+      "enlace": "https://youtube.com/@lcarballog",
+      "duracion": 15,
+      "activo": true,
+      "orden": 1
+    }
+  ]
+}

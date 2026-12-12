@@ -10,7 +10,8 @@
       "enlace": "https://youtube.com/@lcarballog",
       "duracion": 15,
       "activo": true,
-      "orden": 1
+      "orden": 1,
+      "ubicacion": "todos"
     }
   ]
 }

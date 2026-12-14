@@ -3,17 +3,6 @@
   "actualizado": "2026-12-13",
   "publicidades": [
     {
-      "id": "producciones-lcarballog-001",
-      "empresa": "Producciones Lcarballog",
-      "logo": "",
-      "mensaje": "ESPACIO DISPONIBLE PARA PUBLICIDAD",
-      "enlace": "https://youtube.com/@lcarballog",
-      "duracion": 15,
-      "activo": true,
-      "orden": 1,
-      "ubicacion": "todos"
-    },
-    {
       "id": "connpa-tinaquillo-001",
       "empresa": "CONNPA",
       "logo": "https://drive.google.com/uc?export=view&id=1jnjmFBPbZWpF13fMXTO62e_LFnXPRems",

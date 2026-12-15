@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-09",
+  "actualizado": "2026-12-14",
   "albumes": [
     {
       "id": "album_criollo_001",
@@ -1038,6 +1038,77 @@
           "id": "leyda_linares_la_negra_que_te_escopeta",
           "titulo": "La Negra Que Te Escoñeta",
           "audio": "https://drive.google.com/uc?export=download&id=1FtugnClVCeeFpeuynUfGlR-mg7Hpm32u",
+          "numero": 10
+        }
+      ]
+    },
+    {
+      "id": "daniel_leon_corazoncito",
+      "titulo": "Corazoncito",
+      "artista": "Daniel León",
+      "imagen": "https://drive.google.com/uc?export=download&id=16XM41SZBCG6PuyrvNOx62fq7g6RpB7Iq",
+      "descripcion": "Álbum Corazoncito de Daniel León.",
+      "genero": "Música Llanera",
+      "anio": 2026,
+      "canciones": [
+        {
+          "id": "daniel_leon_01",
+          "titulo": "Corazoncito",
+          "audio": "https://drive.google.com/uc?export=download&id=1asuxUr7vFl5beOxt0czupezJ3FXljKVH",
+          "numero": 1
+        },
+        {
+          "id": "daniel_leon_02",
+          "titulo": "Bello Sentimiento",
+          "audio": "https://drive.google.com/uc?export=download&id=18_4Rj0QumS3qyzL2yPDt9LHgvRQNjgLe",
+          "numero": 2
+        },
+        {
+          "id": "daniel_leon_03",
+          "titulo": "La Verdad De Un Palabreo",
+          "audio": "https://drive.google.com/uc?export=download&id=1tNfDDZKmVzLMcXqGDP7s6CYICvenh_nD",
+          "numero": 3
+        },
+        {
+          "id": "daniel_leon_04",
+          "titulo": "Un Paseo Por Venezuela",
+          "audio": "https://drive.google.com/uc?export=download&id=1WH6cId9DnHFglwL9jR7NgsplFLfmhSXa",
+          "numero": 4
+        },
+        {
+          "id": "daniel_leon_05",
+          "titulo": "Te Estoy Queriendo",
+          "audio": "https://drive.google.com/uc?export=download&id=1MdVA9tHydA0E4ZXbtvl2LkdXP8RnyROZ",
+          "numero": 5
+        },
+        {
+          "id": "daniel_leon_06",
+          "titulo": "Perdóname",
+          "audio": "https://drive.google.com/uc?export=download&id=18CQt1afI6ZJ8lcP3rvoXw1DL6sgLiX3f",
+          "numero": 6
+        },
+        {
+          "id": "daniel_leon_07",
+          "titulo": "No Te Imaginas",
+          "audio": "https://drive.google.com/uc?export=download&id=19xqMbndxKbSpsaxYXps0gMt5N3OanFSP",
+          "numero": 7
+        },
+        {
+          "id": "daniel_leon_08",
+          "titulo": "Soy Cojedeño Completo",
+          "audio": "https://drive.google.com/uc?export=download&id=1GaHd_tBVaIZHUBXA2wyz2KhNbLm6F8hz",
+          "numero": 8
+        },
+        {
+          "id": "daniel_leon_09",
+          "titulo": "Ya No Te Quiero",
+          "audio": "https://drive.google.com/uc?export=download&id=1qmRsRQ_T2C3sTn29Yvc6G6tZ57Al3ZPZ",
+          "numero": 9
+        },
+        {
+          "id": "daniel_leon_10",
+          "titulo": "Dialogando Con El Viento",
+          "audio": "https://drive.google.com/uc?export=download&id=1B5N2TQYiV-wb0fPsa7lmZ9ufDSdDCe7D",
           "numero": 10
         }
       ]

@@ -1112,6 +1112,77 @@
           "numero": 10
         }
       ]
+    },
+    {
+      "id": "ramon_casadiego_el_tuerto_jose_domingo",
+      "titulo": "El Tuerto José Domingo",
+      "artista": "Ramón Casadiego",
+      "imagen": "https://drive.google.com/uc?export=download&id=19kyuhxBYhPJgPP1_eOgkSpknu-FUxC5x",
+      "descripcion": "Álbum de Ramón Casadiego, conocido como El Carrao de Tinaquillo.",
+      "genero": "Música Llanera",
+      "anio": 2026,
+      "canciones": [
+        {
+          "id": "ramon_casadiego_1_el_tuerto_jose_domingo",
+          "titulo": "El Tuerto José Domingo",
+          "audio": "https://drive.google.com/uc?export=download&id=1EKMktLk2lGCj2pJocKn-ge1oGjU7suSD",
+          "numero": 1
+        },
+        {
+          "id": "ramon_casadiego_2_fiesta_en_las_mesas",
+          "titulo": "Fiesta en Las Mesas",
+          "audio": "https://drive.google.com/uc?export=download&id=13Mkbuy7FSEwVyZmM6GPiVexJslyXuYD7",
+          "numero": 2
+        },
+        {
+          "id": "ramon_casadiego_3_guardatinajas",
+          "titulo": "Guardatinajas",
+          "audio": "https://drive.google.com/uc?export=download&id=1J09btW1DnvF0Kk4_29X5Hz8SPzYUJmuy",
+          "numero": 3
+        },
+        {
+          "id": "ramon_casadiego_4_en_honor_a_mis_viejos",
+          "titulo": "En honor a Mis Viejos",
+          "audio": "https://drive.google.com/uc?export=download&id=1tP85sXDQIwBvHbe50_bIs4oe21sXDysa",
+          "numero": 4
+        },
+        {
+          "id": "ramon_casadiego_5_me_la_quito_la_familia",
+          "titulo": "Me La Quito La Familia",
+          "audio": "https://drive.google.com/uc?export=download&id=1FMEf-AAwg3kw-g3Plx-pGSXJoMWTLe0p",
+          "numero": 5
+        },
+        {
+          "id": "ramon_casadiego_6_mi_alma_se_fue_con_ella",
+          "titulo": "Mi Alma Se Fue Con Ella",
+          "audio": "https://drive.google.com/uc?export=download&id=1I-OhcsOZoguIM437rlt7uOIfNxPQ4wNW",
+          "numero": 6
+        },
+        {
+          "id": "ramon_casadiego_7_mujer_injusta",
+          "titulo": "Mujer Injusta",
+          "audio": "https://drive.google.com/uc?export=download&id=1vEzAXDF_WE03qOGlDCB8fbvUXBlcEXlm",
+          "numero": 7
+        },
+        {
+          "id": "ramon_casadiego_8_sufrimiento_el_de_mi_madre",
+          "titulo": "Sufrimiento El De Mi Madre",
+          "audio": "https://drive.google.com/uc?export=download&id=1YFY9bxfrX6SCJpQhFFHIW-XHPB8Wwk-u",
+          "numero": 8
+        },
+        {
+          "id": "ramon_casadiego_9_pedro_cancines",
+          "titulo": "Pedro Cancines",
+          "audio": "https://drive.google.com/uc?export=download&id=1MVjqy2Y-ZXKzeH0JZixwNbV9vle9HxlQ",
+          "numero": 9
+        },
+        {
+          "id": "ramon_casadiego_10_recordando_un_coplero",
+          "titulo": "Recordando un Coplero",
+          "audio": "https://drive.google.com/uc?export=download&id=183uX37OUfL1HGSy7J1cSMnGCNCU5mwSg",
+          "numero": 10
+        }
+      ]
     }
   ],
   "sencillos": [

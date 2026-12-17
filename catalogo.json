@@ -1183,6 +1183,88 @@
           "numero": 10
         }
       ]
+    },
+    {
+      "id": "carlitos_castillo_romance_llanero",
+      "titulo": "Romance Llanero",
+      "artista": "Carlitos Castillo",
+      "imagen": "https://drive.google.com/uc?export=download&id=1EKOMcusamgVxBn4i3QoBVd4isRLeM4YA",
+      "descripcion": "Álbum de música llanera de Carlitos Castillo.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "carlitos_castillo_que_lindo_se_ponen_el_llano",
+          "titulo": "Que Lindo Se Ponen el Llano",
+          "audio": "https://drive.google.com/uc?export=download&id=1yr8UlZhIOIyQ6oCTyETRi6XEt9aaLxcr",
+          "numero": 1
+        },
+        {
+          "id": "carlitos_castillo_eras_una_campesina",
+          "titulo": "Eras Una Campesina",
+          "audio": "https://drive.google.com/uc?export=download&id=1BTs6pz5g4WwIH1XEX3S58392C-Ipmu4E",
+          "numero": 2
+        },
+        {
+          "id": "carlitos_castillo_mi_llano_se_pone_triste",
+          "titulo": "Mi Llano Se Pone Triste",
+          "audio": "https://drive.google.com/uc?export=download&id=1qhxPRB2SKwnS4Asr4qe3CCRF5FYXpRim",
+          "numero": 3
+        },
+        {
+          "id": "carlitos_castillo_el_mismo_poeta",
+          "titulo": "El Mismo Poeta",
+          "audio": "https://drive.google.com/uc?export=download&id=1wxUE5e6d3ADY_VoZxtQYtGiMulnhMs3A",
+          "numero": 4
+        },
+        {
+          "id": "carlitos_castillo_cuando_comienza_el_invierno",
+          "titulo": "Cuando Comienza El Invierno",
+          "audio": "https://drive.google.com/uc?export=download&id=10WuzptVbGN7g--jo3KOPEQXs81QE9Zv6",
+          "numero": 5
+        },
+        {
+          "id": "carlitos_castillo_romance_llanero",
+          "titulo": "Romance Llanero",
+          "audio": "https://drive.google.com/uc?export=download&id=1tpni8D7j2c_t6357fp0XP9HW6Vx-UyxC",
+          "numero": 6
+        },
+        {
+          "id": "carlitos_castillo_alla_en_mi_llano",
+          "titulo": "Allá En Mi Llano",
+          "audio": "https://drive.google.com/uc?export=download&id=19V8KWbXgrSmIK7A5aZRx-RwziEUudpxz",
+          "numero": 7
+        },
+        {
+          "id": "carlitos_castillo_contrapunteo",
+          "titulo": "Contrapunteo",
+          "audio": "https://drive.google.com/uc?export=download&id=1jsgw6hTNyhtQfSb5PuBqcC98vRSazd0R",
+          "numero": 8
+        },
+        {
+          "id": "carlitos_castillo_nadando_en_el_aguardiente",
+          "titulo": "Nadando En El Aguardiente",
+          "audio": "https://drive.google.com/uc?export=download&id=1YlaeE1_3qqW-FVoA6aVn6_5pfzRxSpz0",
+          "numero": 9
+        },
+        {
+          "id": "carlitos_castillo_ilusionada",
+          "titulo": "Ilusionada",
+          "audio": "https://drive.google.com/uc?export=download&id=1deJYkn3oVidhe46CRw-cCNuwCPqHHIUH",
+          "numero": 10
+        },
+        {
+          "id": "carlitos_castillo_pase_por_mi_llano",
+          "titulo": "Pase Por Mi Llano",
+          "audio": "https://drive.google.com/uc?export=download&id=1btVFD5T3rSkJZAL4TgYneK1F4no7Huti",
+          "numero": 11
+        },
+        {
+          "id": "carlitos_castillo_yo_soy_la_nueva_esperanza",
+          "titulo": "Yo Soy La Nueva Esperanza",
+          "audio": "https://drive.google.com/uc?export=download&id=1WwWN_SeM6OQQcOFZ2Da-50ZpoNa6Pgah",
+          "numero": 12
+        }
+      ]
     }
   ],
   "sencillos": [

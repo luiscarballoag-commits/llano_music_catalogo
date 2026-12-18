@@ -1347,6 +1347,82 @@
           "numero": 12
         }
       ]
+    },
+    {
+      "id": "ramon_casadiego_rosas_para_mi_esposa",
+      "titulo": "Rosas Para Mi Esposa",
+      "artista": "Ramón Casadiego",
+      "imagen": "https://drive.google.com/uc?export=download&id=1HaYz6gs4Sd9xD30AfE6VkzSbPPvjx8C7",
+      "descripcion": "Álbum de música llanera de Ramón Casadiego.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "ramon_casadiego_rosas_para_mi_esposa_tema",
+          "titulo": "Rosas Para Mi Esposa",
+          "audio": "https://drive.google.com/uc?export=download&id=15icDjJ8miysf1Q0tulZ6bahSY57N0BMp",
+          "numero": 1
+        },
+        {
+          "id": "ramon_casadiego_ayer_nomas",
+          "titulo": "Ayer Nomás",
+          "audio": "https://drive.google.com/uc?export=download&id=14T81PQ0epqj3TaHxTWXgrBxY8tiRxQcy",
+          "numero": 2
+        },
+        {
+          "id": "ramon_casadiego_adios_barrancas_de_arauca_nueva_grabacion",
+          "titulo": "Adiós Barrancas De Arauca",
+          "audio": "https://drive.google.com/uc?export=download&id=1dbRp1GDNuu3jBPOzJSt4l6Pm8C1LFj1s",
+          "numero": 3
+        },
+        {
+          "id": "ramon_casadiego_de_tinaquillo_a_mas_nunca",
+          "titulo": "De Tinaquillo A Más Nunca",
+          "audio": "https://drive.google.com/uc?export=download&id=1GtKbNVd125Wj06H0rmMzZAupvKupflxb",
+          "numero": 4
+        },
+        {
+          "id": "ramon_casadiego_mujer_tinaquillera",
+          "titulo": "Mujer Tinaquillera",
+          "audio": "https://drive.google.com/uc?export=download&id=1KOwIe8qc3_1HBBbE8HACMbJ2gzSClPYo",
+          "numero": 5
+        },
+        {
+          "id": "ramon_casadiego_el_tigre_come_borracho",
+          "titulo": "El Tigre Come Borracho",
+          "audio": "https://drive.google.com/uc?export=download&id=1xiQXo4nJJM6IIcN5nDaFFIT1YSNNUXQi",
+          "numero": 6
+        },
+        {
+          "id": "ramon_casadiego_yo_naci_en_un_paraiso",
+          "titulo": "Yo Nací En Un Paraíso",
+          "audio": "https://drive.google.com/uc?export=download&id=1ipwnTWEagCFzx4HRPTreVDTg4ttHOHDl",
+          "numero": 7
+        },
+        {
+          "id": "ramon_casadiego_tigres_coleados",
+          "titulo": "Tigres Coleados",
+          "audio": "https://drive.google.com/uc?export=download&id=1XoQ35CxwFi-qoCqULbrTSRUYKidcUrih",
+          "numero": 8
+        },
+        {
+          "id": "ramon_casadiego_todo_un_milenio",
+          "titulo": "Todo un Milenio",
+          "audio": "https://drive.google.com/uc?export=download&id=1IzUAcB4ulnA57AJYQBVBo0SJOy3clQAh",
+          "numero": 9
+        },
+        {
+          "id": "ramon_casadiego_mal_de_amores",
+          "titulo": "Mal De Amores",
+          "audio": "https://drive.google.com/uc?export=download&id=1UFsafTwWyYMwr-YwYfASx2kPkqNHjEWi",
+          "numero": 10
+        },
+        {
+          "id": "ramon_casadiego_el_gran_mariscal",
+          "titulo": "El Gran Mariscal",
+          "audio": "https://drive.google.com/uc?export=download&id=12tbS5c-Mp4sbB8GPXhBeY-4HIbK4-_WH",
+          "numero": 11
+        }
+      ]
     }
   ],
   "sencillos": [

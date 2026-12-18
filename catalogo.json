@@ -1265,6 +1265,88 @@
           "numero": 12
         }
       ]
+    },
+    {
+      "id": "rafael_bolivar_mi_romance_en_el_tranquero",
+      "titulo": "Mi Romance En El Tranquero",
+      "artista": "Rafael Bolívar",
+      "imagen": "https://drive.google.com/uc?export=download&id=1X2tfj1MjZnaPIsRCoHkrrDFa-ELG-QZB",
+      "descripcion": "Álbum de música llanera de Rafael Bolívar.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "rafael_bolivar_pobres_canoeros",
+          "titulo": "Pobres Canoeros",
+          "audio": "https://drive.google.com/uc?export=download&id=1a8TbaLt_pSX22pHsPq_yPbtGX3OQ6Tlq",
+          "numero": 1
+        },
+        {
+          "id": "rafael_bolivar_el_llano_fue_mi_maestro",
+          "titulo": "El Llano Fue Mi Maestro",
+          "audio": "https://drive.google.com/uc?export=download&id=1j-pwD5PrjA5bmh86R4XH7vi93MorldpJ",
+          "numero": 2
+        },
+        {
+          "id": "rafael_bolivar_sufriendo_de_una_madre",
+          "titulo": "Sufriendo De Una Madre",
+          "audio": "https://drive.google.com/uc?export=download&id=14rhs-MOU9wIIyyQJiDJH5lEw0fJA7JK0",
+          "numero": 3
+        },
+        {
+          "id": "rafael_bolivar_somos_amantes_en_secreto",
+          "titulo": "Somos Amantes En Secreto",
+          "audio": "https://drive.google.com/uc?export=download&id=1D9tu9vQ-6z2r1OFNBpfzQ3FtAug7pTvZ",
+          "numero": 4
+        },
+        {
+          "id": "rafael_bolivar_amigo_pedro_morales",
+          "titulo": "Amigo Pedro Morales",
+          "audio": "https://drive.google.com/uc?export=download&id=1jaD0OQtPS5kjtKZG20j4B1Y4bn3c-CVS",
+          "numero": 5
+        },
+        {
+          "id": "rafael_bolivar_mi_juramento",
+          "titulo": "Mi Juramento",
+          "audio": "https://drive.google.com/uc?export=download&id=18YH_fS3DcT8cR1MQHUQvegyWFBQ4HwKE",
+          "numero": 6
+        },
+        {
+          "id": "rafael_bolivar_mi_romance_en_el_tranquero",
+          "titulo": "Mi Romance En El Tranquero",
+          "audio": "https://drive.google.com/uc?export=download&id=1bK0JGtiqWDR3Y9PW6xzJGU_J8UN9hSXt",
+          "numero": 7
+        },
+        {
+          "id": "rafael_bolivar_mi_catira_es_sinvergueza",
+          "titulo": "Mi Catira Es Sinvergueza",
+          "audio": "https://drive.google.com/uc?export=download&id=18_sCn7-nR4G87dRZUlP2hRGtsygmIa5a",
+          "numero": 8
+        },
+        {
+          "id": "rafael_bolivar_aquel_que_joven_se_casa",
+          "titulo": "Aquel Que Joven Se Casa",
+          "audio": "https://drive.google.com/uc?export=download&id=1n0-Fl6eKbQKGiQhczx3P1_HNnol3B3Cb",
+          "numero": 9
+        },
+        {
+          "id": "rafael_bolivar_la_conoci_en_tinaquillo",
+          "titulo": "La Conocí En Tinaquillo",
+          "audio": "https://drive.google.com/uc?export=download&id=1-fF3KkAIaLRV-Du4oTjQrkPIqZZEE7ki",
+          "numero": 10
+        },
+        {
+          "id": "rafael_bolivar_canto_a_tinaquillo",
+          "titulo": "Canto A Tinaquillo",
+          "audio": "https://drive.google.com/uc?export=download&id=1BPvkYoq1t2zdPT3tozm_7wuTQEThHGPv",
+          "numero": 11
+        },
+        {
+          "id": "rafael_bolivar_asi_es_nuestro_amor",
+          "titulo": "Así Es Nuestro Amor",
+          "audio": "https://drive.google.com/uc?export=download&id=15x3YQ_Z3yBhGj2_e-drwNF-a8tutJ1Lw",
+          "numero": 12
+        }
+      ]
     }
   ],
   "sencillos": [

@@ -1423,6 +1423,182 @@
           "numero": 11
         }
       ]
+    },
+    {
+      "id": "tirso_avila_el_guayabo_de_un_poeta",
+      "titulo": "El Guayabo De Un Poeta",
+      "artista": "Tirso Ávila",
+      "imagen": "https://drive.google.com/uc?export=download&id=1iCZMPsXnq0PhuM3unFn4vHy5WCh44AoI",
+      "descripcion": "Álbum de Tirso Ávila, El Mocho De Oro.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_01_el_guayabo_de_un_poeta",
+          "titulo": "El Guayabo De Un Poeta",
+          "audio": "https://drive.google.com/uc?export=download&id=1jwsnAMgEfEfRMAFeSLjtxDpWxTxDf0wT",
+          "numero": 1
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_02_pa_cojedes_va_mi_canto",
+          "titulo": "Pa' Cojedes Va Mi Canto",
+          "audio": "https://drive.google.com/uc?export=download&id=1ryAltnQCWQ4UXAD-pEzaA0pEahSb-H2z",
+          "numero": 2
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_03_camino_real_de_mi_llano",
+          "titulo": "Camino Real De Mi Llano",
+          "audio": "https://drive.google.com/uc?export=download&id=1n-dN-F4FdfftXCgfGckQCKP_1clYWY_7",
+          "numero": 3
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_04_mi_negra_rosa",
+          "titulo": "Mi Negra Rosa",
+          "audio": "https://drive.google.com/uc?export=download&id=1jgZ9I551ZXl5z7Fxng4ilJJt978FrxUZ",
+          "numero": 4
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_05_un_borracho_enamorado",
+          "titulo": "Un Borracho Enamorado",
+          "audio": "https://drive.google.com/uc?export=download&id=12NIroM4ZaDLCK2DDHpb5-ofY4MuvuQg_",
+          "numero": 5
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_06_despedida_de_un_poeta",
+          "titulo": "Despedida De Un Poeta",
+          "audio": "https://drive.google.com/uc?export=download&id=1zTku7THUgYcIHV1HbB-kWKhXsWd9d9Pg",
+          "numero": 6
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_07_mamonal_enamorado",
+          "titulo": "Mamonal Enamorado",
+          "audio": "https://drive.google.com/uc?export=download&id=1_obYDIU18A_T8LoXAbf6wUXwR4u6a3Yt",
+          "numero": 7
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_08_la_muerte_de_meloncito",
+          "titulo": "La Muerte de Meloncito",
+          "audio": "https://drive.google.com/uc?export=download&id=1AkQFX3C2WRcIsNpsY_yEpLrtJ3zu0M2i",
+          "numero": 8
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_09_del_llano_queda_muy_poco",
+          "titulo": "Del Llano Queda Muy Poco",
+          "audio": "https://drive.google.com/uc?export=download&id=1pdchCFm-hAjhLzeIQyg8vmbn8DdyEbKB",
+          "numero": 9
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_10_viejo_caney_sabanero",
+          "titulo": "Viejo Caney Sabanero",
+          "audio": "https://drive.google.com/uc?export=download&id=1vLEys44hftMQEay0IRgwzll0lylYMXCF",
+          "numero": 10
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_11_coleador_resuelto",
+          "titulo": "Coleador Resuelto",
+          "audio": "https://drive.google.com/uc?export=download&id=1LOAeCtdoTO8NwjjicnmpkwLlq-UxnxRD",
+          "numero": 11
+        },
+        {
+          "id": "tirso_avila_guayabo_poeta_cancion_12_viejo_caporal",
+          "titulo": "Viejo Caporal",
+          "audio": "https://drive.google.com/uc?export=download&id=1-rmjP_IgGjq3AljcsiWU4myMKNwYFQOI",
+          "numero": 12
+        }
+      ]
+    },
+    {
+      "id": "tirso_avila_yo_tambien_tengo_un_guayabo",
+      "titulo": "Yo También Tengo Un Guayabo",
+      "artista": "Tirso Ávila",
+      "imagen": "https://drive.google.com/uc?export=download&id=1833Mx0bqD6b8pcw-zI1MyPVR6SqSzkSs",
+      "descripcion": "Álbum de Tirso Ávila, El Mocho De Oro.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_01_yo_tambien_tengo_un_guayabo",
+          "titulo": "Yo También Tengo un Guayabo",
+          "audio": "https://drive.google.com/uc?export=download&id=1uVYsNmPvRlgeMEEl3LiywTXq7FaWnJb9",
+          "numero": 1
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_02_llanero_nato",
+          "titulo": "Llanero Nato",
+          "audio": "https://drive.google.com/uc?export=download&id=1zjCrjbZWQN3hVw6O4nT-7Un5hK8frwG6",
+          "numero": 2
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_03_bajo_el_cielo_azul_del_llano",
+          "titulo": "Bajo El Cielo Azul Del Llano",
+          "audio": "https://drive.google.com/uc?export=download&id=1p7nN8AL5A17ObGgJIa0lmto7zCi2V6q0",
+          "numero": 3
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_04_las_penas_de_un_hombre_solo",
+          "titulo": "Las Penas De Un Hombre Solo",
+          "audio": "https://drive.google.com/uc?export=download&id=1UsjQiYI47ZYzcQN5fjXzQoHHmZWCHx1J",
+          "numero": 4
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_05_volvere_de_nuevo_al_pueblo",
+          "titulo": "Volveré De Nuevo Al Pueblo",
+          "audio": "https://drive.google.com/uc?export=download&id=1rs6wY7Dg0EcHGAgUH0oWHKpCdT2Difa1",
+          "numero": 5
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_06_olvidame_cuando_quieras",
+          "titulo": "Olvídame Cuando Quieras",
+          "audio": "https://drive.google.com/uc?export=download&id=1zG0xrOXlwrfiaj1M5z64KyFyRkUWgCMw",
+          "numero": 6
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_07_el_pasa_trabajo",
+          "titulo": "El Pasa Trabajo",
+          "audio": "https://drive.google.com/uc?export=download&id=11IEuvXmHBUUBW_yp9y1dRxQER6QFtkX6",
+          "numero": 7
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_08_soy_un_pobre_campesino",
+          "titulo": "Soy Un Pobre Campesino",
+          "audio": "https://drive.google.com/uc?export=download&id=1g6qjAbRuHPxcPcpvl6_3PFKv6wUwjRGq",
+          "numero": 8
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_09_entro_el_verano_compadre",
+          "titulo": "Entro el Verano Compadre",
+          "audio": "https://drive.google.com/uc?export=download&id=1cxk2fAK6XT6xwqMTJK2nGKZxq-BVoify",
+          "numero": 9
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_10_mi_llano_se_puso_triste",
+          "titulo": "Mi Llano Se Puso Triste",
+          "audio": "https://drive.google.com/uc?export=download&id=1E0PIvBhiIC1pOr_nhAS1qfeICzombU5q",
+          "numero": 10
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_11_mis_recuerdos_de_infancia",
+          "titulo": "Mis Recuerdos De Infancia",
+          "audio": "https://drive.google.com/uc?export=download&id=1FyeTS-m1WLcMHv-LUMZKLI5WsSf-QWCl",
+          "numero": 11
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_12_como_te_extrano_mi_llano",
+          "titulo": "Cómo Te Extraño Mi Llano",
+          "audio": "https://drive.google.com/uc?export=download&id=1j6xVyDYu0GDSNsAVbjojf4vDu2Jx1VGe",
+          "numero": 12
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_13_el_pobre_don",
+          "titulo": "El Pobre Don",
+          "audio": "https://drive.google.com/uc?export=download&id=1LMwfMdcvGPw4f5tjf9E2ZxVOB3XbpKAl",
+          "numero": 13
+        },
+        {
+          "id": "tirso_avila_otro_guayabo_cancion_14_de_parranda_por_elorza",
+          "titulo": "De Parranda Por Elorza",
+          "audio": "https://drive.google.com/uc?export=download&id=1J1IQoB_3NxVy21UyGR9HS9jMHHVdZ6lL",
+          "numero": 14
+        }
+      ]
     }
   ],
   "sencillos": [

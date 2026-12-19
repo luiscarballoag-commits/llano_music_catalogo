@@ -1599,6 +1599,76 @@
           "numero": 14
         }
       ]
+    },
+    {
+      "id": "antonio_pinto_si_me_dejan_vivir",
+      "titulo": "Si Me Dejan Vivir",
+      "artista": "Antonio Pinto",
+      "imagen": "https://drive.google.com/uc?export=download&id=1cPAbGp1CVe2Ckti8Cy1MTBlxWW5ha2J-",
+      "descripcion": "Álbum de Antonio Pinto, El Ventarrón De La Copla.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_01_el_ventarron_de_la_copla",
+          "titulo": "El Ventarrón De La Copla",
+          "audio": "https://drive.google.com/uc?export=download&id=1JiUCCxvi7WUMV1yw9ZAW_3FCi_vBOjrG",
+          "numero": 1
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_02_la_casa_que_me_pediste",
+          "titulo": "La Casa Que Me pediste",
+          "audio": "https://drive.google.com/uc?export=download&id=1ptvcsfDQS71ObDfTJ4MqrnNqeadCXqTM",
+          "numero": 2
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_03_pidiendole_a_dios",
+          "titulo": "Pidiéndole A Dios",
+          "audio": "https://drive.google.com/uc?export=download&id=1r4yOwUDPhq9FgS0eNmDVAeV8gSBfsFZY",
+          "numero": 3
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_04_si_me_dejan_vivir",
+          "titulo": "Si Me Dejan Vivir",
+          "audio": "https://drive.google.com/uc?export=download&id=1Xs7-bbUye_n75N1yoLVQgQz3ey1X9VZa",
+          "numero": 4
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_05_las_estillas_del_guayabo",
+          "titulo": "Las Estillas Del Guayabo",
+          "audio": "https://drive.google.com/uc?export=download&id=17xS8SNWjMU6qtwh0qmx0Q88aF6N1NTZd",
+          "numero": 5
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_06_la_encontre",
+          "titulo": "La Encontré",
+          "audio": "https://drive.google.com/uc?export=download&id=1l4V-VQ8y1-xW-sVRIDCxgkcTSIRN3Brr",
+          "numero": 6
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_07_quien_no_cuida_lo_que_tiene",
+          "titulo": "Quien No Cuida Lo Que Tiene",
+          "audio": "https://drive.google.com/uc?export=download&id=1UvbFICMNzvYlvUi7xaFv4ql-DW_L3_cv",
+          "numero": 7
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_08_el_propio_descuido",
+          "titulo": "El Propio Descuido",
+          "audio": "https://drive.google.com/uc?export=download&id=1NK1uHM2ZXAxVTPca0wVJvwuQuG3gBLwx",
+          "numero": 8
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_09_me_arruino_mi_caporal",
+          "titulo": "Me Arruinó Mi Caporal",
+          "audio": "https://drive.google.com/uc?export=download&id=14bpdCVYMiEM0iDKXKef11YnaC_avgcPi",
+          "numero": 9
+        },
+        {
+          "id": "antonio_pinto_si_me_dejan_vivir_10_de_que_la_amanzo_la_amanzo",
+          "titulo": "De Que La Amanzo La Amanzo",
+          "audio": "https://drive.google.com/uc?export=download&id=1LRXyGCfkMnDHDaVRPh5SvY5Wq4UEgasq",
+          "numero": 10
+        }
+      ]
     }
   ],
   "sencillos": [

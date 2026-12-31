@@ -5428,6 +5428,38 @@
       "url": "https://drive.google.com/uc?export=download&id=1f8idE8BjW37eD6csI4s8q4ch5AFrq0_5",
       "audio": "https://drive.google.com/uc?export=download&id=1f8idE8BjW37eD6csI4s8q4ch5AFrq0_5",
       "duracion": null
+    },
+    {
+      "id": "cesar_orellana_estrenos_decembrinos",
+      "titulo": "Estrenos Decembrinos",
+      "artista": "César Orellana",
+      "imagen": "https://drive.google.com/uc?export=download&id=10_a9AWlmrPlScTNlK2NOe-bX0-BUX7wd",
+      "url": "https://drive.google.com/uc?export=download&id=1VAGhtWF14XimdcFttz_n__3BuFudsZWJ",
+      "audio": "https://drive.google.com/uc?export=download&id=1VAGhtWF14XimdcFttz_n__3BuFudsZWJ"
+    },
+    {
+      "id": "cesar_orellana_entre_coplas_y_verdades",
+      "titulo": "Entre Coplas y Verdades",
+      "artista": "César Orellana",
+      "imagen": "https://drive.google.com/uc?export=download&id=10_a9AWlmrPlScTNlK2NOe-bX0-BUX7wd",
+      "url": "https://drive.google.com/uc?export=download&id=1n8P6kejZCAx7T4t5uiJVo9qW7vllhkUX",
+      "audio": "https://drive.google.com/uc?export=download&id=1n8P6kejZCAx7T4t5uiJVo9qW7vllhkUX"
+    },
+    {
+      "id": "deivi_bordones_camino_que_vas_al_fundo",
+      "titulo": "Camino Que Vas Al Fundo",
+      "artista": "Deivi Bordones",
+      "imagen": "assets/images/logo/logo_llano_music.png",
+      "url": "https://drive.google.com/uc?export=download&id=17kdB_SN1x47MPCeFIEpI6f5LwhoM3OzT",
+      "audio": "https://drive.google.com/uc?export=download&id=17kdB_SN1x47MPCeFIEpI6f5LwhoM3OzT"
+    },
+    {
+      "id": "santiago_rojas_despedida_en_navidad",
+      "titulo": "Despedida En Navidad",
+      "artista": "Santiago Rojas",
+      "imagen": "assets/images/clasicos/Santiago_Rojas.png",
+      "url": "https://drive.google.com/uc?export=download&id=1KvFH-L2qCqZj51Pq9c7M_qOFizPxa44c",
+      "audio": "https://drive.google.com/uc?export=download&id=1KvFH-L2qCqZj51Pq9c7M_qOFizPxa44c"
     }
   ]
 }

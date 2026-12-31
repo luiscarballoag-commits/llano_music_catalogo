@@ -1669,6 +1669,40 @@
           "numero": 10
         }
       ]
+    },
+    {
+      "id": "genesis_fuenmayor_tributo_al_rey",
+      "titulo": "Tributo Al Rey",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "descripcion": "Álbum de Génesis Fuenmayor.",
+      "genero": "Música Llanera",
+      "canciones": [
+        {
+          "id": "genesis_fuenmayor_tributo_al_rey_01_bellezas_del_paso_arauca",
+          "titulo": "Bellezas Del Paso Arauca",
+          "audio": "https://drive.google.com/uc?export=download&id=1pcwT5NFiL2Y1FsucO5g4OYceAe2zHSt9",
+          "numero": 1
+        },
+        {
+          "id": "genesis_fuenmayor_tributo_al_rey_02_lagrimas_en_el_camino",
+          "titulo": "Lágrimas En El Camino",
+          "audio": "https://drive.google.com/uc?export=download&id=1HFzN3_niKufyDsJjgP-du1KdHyBz0oXD",
+          "numero": 2
+        },
+        {
+          "id": "genesis_fuenmayor_tributo_al_rey_03_llanero_no_se_arrincona",
+          "titulo": "Llanero No Se Arrincona",
+          "audio": "https://drive.google.com/uc?export=download&id=1MPYBeIgL1MwIMjZwiSWH3AM_DRjL0aPC",
+          "numero": 3
+        },
+        {
+          "id": "genesis_fuenmayor_tributo_al_rey_04_sufro_desde_que_naci",
+          "titulo": "Sufro Desde Que Nací",
+          "audio": "https://drive.google.com/uc?export=download&id=1f9B94ePWhfmHqudd6SvPGLauU7V1JGL-",
+          "numero": 4
+        }
+      ]
     }
   ],
   "sencillos": [

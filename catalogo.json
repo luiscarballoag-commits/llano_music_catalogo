@@ -5460,6 +5460,54 @@
       "imagen": "assets/images/clasicos/Santiago_Rojas.png",
       "url": "https://drive.google.com/uc?export=download&id=1KvFH-L2qCqZj51Pq9c7M_qOFizPxa44c",
       "audio": "https://drive.google.com/uc?export=download&id=1KvFH-L2qCqZj51Pq9c7M_qOFizPxa44c"
+    },
+    {
+      "id": "genesis_fuenmayor_manana_empaneto_el_rancho",
+      "titulo": "Mañana Empañeto El Rancho",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "url": "https://drive.google.com/uc?export=download&id=1QPFuFZFyfJTLmLFoEUDVl9vHOiu3hoQV",
+      "audio": "https://drive.google.com/uc?export=download&id=1QPFuFZFyfJTLmLFoEUDVl9vHOiu3hoQV"
+    },
+    {
+      "id": "genesis_fuenmayor_navegando_sin_destino",
+      "titulo": "Navegando Sin Destino",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "url": "https://drive.google.com/uc?export=download&id=1e_ZKvKwlVh5Jci_TB_CWxl7X-6B114sZ",
+      "audio": "https://drive.google.com/uc?export=download&id=1e_ZKvKwlVh5Jci_TB_CWxl7X-6B114sZ"
+    },
+    {
+      "id": "genesis_fuenmayor_me_llego_tarde_la_carta",
+      "titulo": "Me Llegó Tarde La Carta",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "url": "https://drive.google.com/uc?export=download&id=1FKM77CUBWz5c-gCbfQU_6cQdZzZM_2Mz",
+      "audio": "https://drive.google.com/uc?export=download&id=1FKM77CUBWz5c-gCbfQU_6cQdZzZM_2Mz"
+    },
+    {
+      "id": "genesis_fuenmayor_imponiendo_mi_marca",
+      "titulo": "Imponiendo Mi Marca",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "url": "https://drive.google.com/uc?export=download&id=1vyTI3h3A2apmBSks9dNSh7-YCMTKuKeh",
+      "audio": "https://drive.google.com/uc?export=download&id=1vyTI3h3A2apmBSks9dNSh7-YCMTKuKeh"
+    },
+    {
+      "id": "genesis_fuenmayor_guayabo_matador",
+      "titulo": "Guayabo Matador",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "url": "https://drive.google.com/uc?export=download&id=1365qWBoU62fzLvFDv13CxxFwJyc75CTD",
+      "audio": "https://drive.google.com/uc?export=download&id=1365qWBoU62fzLvFDv13CxxFwJyc75CTD"
+    },
+    {
+      "id": "genesis_fuenmayor_hija_del_llano_infinito",
+      "titulo": "Hija Del Llano Infinito",
+      "artista": "Génesis Fuenmayor",
+      "imagen": "https://drive.google.com/uc?export=download&id=1K2HI80_fHPBfq_RzFCfhPls0hWsVENM7",
+      "url": "https://drive.google.com/uc?export=download&id=1Bjo7powKvNdSkaHRh7Cat4GN9-FL3DV-",
+      "audio": "https://drive.google.com/uc?export=download&id=1Bjo7powKvNdSkaHRh7Cat4GN9-FL3DV-"
     }
   ]
 }
